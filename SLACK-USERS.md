@@ -55,17 +55,33 @@ Log into Slack online or download it to your desktop from the following places.
 
 **Channel names & descriptions**
 
-#accessibility
-#alpha
-#appreciations
-#cooltech
-#data
-#general
-#learnings
-#random
-#twitterfeed
-#userneeds
-#wins
+#accessibility\
+Members: All Team Alpha\
+Purpose: channel for conversation about providing equal access and equal opportunity to people with diverse abilities.
+ 
+#appreciations\
+Members: All Team Alpha\
+Purpose: channel for appreciating and celebrating each other 
+
+#general\
+Members: All Team Alpha\
+Purpose: channel for conversations or questions meant for the whole team
+
+#learnings\
+Members: All Team Alpha\
+Purpose: channel for sharing interesting articles, video or other content to educate and inspire each other and inform our work
+
+#random\
+Members: All Team Alpha\
+Purpose: channel for sharing random thoughts or ideas related to our work and team
+
+#twitterfeed\
+Members: All Team Alpha\
+Purpose: pulls in tweets and mentions
+
+#userneeds\
+Members: All Team Alpha\
+Purpose: channel for all things UX
 
 **Joining other Slack groups**
 
