@@ -15,6 +15,7 @@ Slack is a required chat tool for the Alpha team. We’ll use it to communicate 
 * Expect everything you share will be made public. Every word you write, photo you upload, and link you share is entered into a public forum.
 
 **Policy Compliance**
+
 Users must review, sign and comply with the following GovOps Policies:
 * Acceptable Use
 * Security
@@ -23,22 +24,26 @@ Users must review, sign and comply with the following GovOps Policies:
 * Put signed policies here [LINK TO FOLDER]
 
 **Setup**
+
 Log into Slack online or download it to your desktop from the following places. 
 * For Mac users: https://slack.com/downloads/mac     
 * For Windows users: 64-BIT: https://slack.com/downloads/windows
 * The recommended version is 4.1.2 or newer.
 
 **Adding people**
+
 * Only the administrator can add new people.
 * If you would like to add new people, submit a request to add a new user on the #Admin channel. 
 
 **Removing people**
+
 * Only the administrator can remove users.
 * Staff will be removed when they are no longer working on the project or when they leave state service.
 * Any user will be removed if they abuse or fail to comply with Alpha expectations. 
 * If you believe a user is abusing Slack or not acting in compliance with staff rules, please notify the administrator.
 
 **Creating new channels**
+
 * Only the administrator can add new channels.
 * The administrator will process and reply to all requests for new channels on the #Admin channel.
 * How to submit a request: 
@@ -49,6 +54,7 @@ Log into Slack online or download it to your desktop from the following places.
   * Channels that end with -public may include members of the public.
 
 **Channel names & descriptions**
+
 #accessibility
 #alpha
 #appreciations
@@ -62,12 +68,14 @@ Log into Slack online or download it to your desktop from the following places.
 #wins
 
 **Joining other Slack groups**
+
 * If you’re invited to Slack workspaces made by government entities or contractors with the government:
   * You may join those workspaces as necessary for your work. 
   * Join those workspaces with your government email address and ensure your avatar and profile information are consistent across all Slack workspaces. 
 * If you’re invited to Slack workspaces unrelated to your job, you must join those workspaces with a personal email address.
 
 **Tips**
+
 * **Channels** 
 You will find channels on the left-hand side of Slack. They begin with the hash symbol (#). You can join other channels by clicking on the “Channels” link above the list of existing channels
 
